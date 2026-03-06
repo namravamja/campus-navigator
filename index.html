@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Silver Oak University - Smart Navigator</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header class="hero">
+        <h1>Welcome to Silver Oak University</h1>
+        <p>Your Complete Campus Guide & Navigator</p>
+    </header>
+
+    <div class="container">
+        <nav class="sidebar">
+            <h3><i class="fas fa-compass"></i> Explore</h3>
+            <button class="nav-btn" onclick="show('admission')"><i class="fas fa-door-open"></i> Admission Cell</button>
+            <button class="nav-btn" onclick="show('library')"><i class="fas fa-book-reader"></i> Central Library</button>
+            <button class="nav-btn" onclick="show('canteen')"><i class="fas fa-hamburger"></i> Canteen & Food</button>
+            <button class="nav-btn" onclick="show('exam')"><i class="fas fa-edit"></i> Exam Halls</button>
+            <button class="nav-btn" onclick="show('auditorium')"><i class="fas fa-theater-masks"></i> Auditorium</button>
+            <button class="nav-btn" onclick="show('departments')"><i class="fas fa-building"></i> Departments</button>
+            <button class="nav-btn" onclick="showInfo('parking')"><i class="fas fa-parking"></i> Parking Status</button>
+            <button class="nav-btn" onclick="show('studentPortal')"><i class="fas fa-user-graduate"></i> Student Portal</button>
+        </nav>
+
+        <main class="content">
+
+            <!-- ========== ADMISSION SECTION ========== -->
+            <div id="admission" class="section">
+                <span class="location-tag">Block A: 1st & 2nd Floor</span>
+                <h2>Admission Cell - Block A</h2>
+                <div class="img-box"><img src="./images/admissioncell.png" alt="Admission Cell"></div>
+                <div class="rule-box">
+                    <strong>Note:</strong> Carry all original documents and 2 sets of photocopies for admission.
+                </div>
+                <div class="dept-list">
+                    <div class="rule-box">
+                        <div class="dept-item"><h4>1. B.Tech Computer Engineering</h4><p>Fees: ₹78,000/yr | Duration: 4 Years</p></div>
+                    </div>
+                    <div class="rule-box">
+                        <div class="dept-item"><h4>2. Mechanical Engineering</h4><p>Fees: ₹72,000/yr | 4 Years</p></div>
+                    </div>
+                    <div class="rule-box">
+                        <div class="dept-item"><h4>3. Civil Engineering</h4><p>Fees: ₹72,000/yr | 4 Years</p></div>
+                    </div>
+                    <div class="rule-box">
+                        <div class="dept-item"><h4>4. IT Engineering</h4><p>Fees: ₹78,000/yr | 4 Years</p></div>
+                    </div>
+                    <div class="rule-box">
+                        <div class="dept-item"><h4>5. Electrical Engineering</h4><p>Fees: ₹72,000/yr | 4 Years</p></div>
+                    </div>
+                    <div class="rule-box">
+                        <div class="dept-item"><h4>6. Pharmacy</h4><p>Fees: ₹65,000/yr | 4 Years</p></div>
+                    </div>
+                    <div class="rule-box">
+                        <div class="dept-item"><h4>7. B.Sc (CS)</h4><p>Fees: ₹40,000/yr | 3 Years</p></div>
+                    </div>
+                    <div class="rule-box">
+                        <div class="dept-item"><h4>8. M.Tech (CE)</h4><p>Fees: ₹90,000/yr | 2 Years</p></div>
+                    </div>
+                    <div class="rule-box">
+                        <div class="dept-item"><h4>9. MBA</h4><p>Fees: ₹85,000/yr | 2 Years</p></div>
+                    </div>
+                    <div class="rule-box">
+                        <div class="dept-item"><h4>10. Fashion Designing</h4><p>Fees: ₹55,000/yr | 3 Years</p></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ========== LIBRARY SECTION ========== -->
+            <div id="library" class="section">
+                <span class="location-tag">Block A: 3rd & 4th Floor</span>
+                <h2>Central Library</h2>
+                <div class="img-box"><img src="./images/library.png" alt="Library"></div>
+                <div class="rule-box" style="border-color: #003399; background: #eef2ff;">
+                    <i class="fas fa-id-card"></i> <strong>IMPORTANT:</strong> Students must wear their ID Card visibly at all times to enter the library.
+                </div>
+            </div>
+
+            <!-- ========== CANTEEN SECTION ========== -->
+            <div id="canteen" class="section">
+                <h2>Canteen & Food Court (5 Shops)</h2>
+                <div class="canteen-grid">
+                    <div class="shop-card" onclick="alert('Menu: Tea, Coffee, Puffs, Biscuits')"><i class="fas fa-coffee fa-2x"></i><p>Shop 1: Snacks</p></div>
+                    <div class="shop-card" onclick="alert('Menu: Gujarati Thali, Punjabi Thali')"><i class="fas fa-utensils fa-2x"></i><p>Shop 2: Meals</p></div>
+                    <div class="shop-card" onclick="alert('Menu: Pizza, Burger, Sandwiches')"><i class="fas fa-pizza-slice fa-2x"></i><p>Shop 3: Fast Food</p></div>
+                    <div class="shop-card" onclick="alert('Menu: Dosa, Idli, Vada')"><i class="fas fa-stroopwafel fa-2x"></i><p>Shop 4: South Indian</p></div>
+                    <div class="shop-card" onclick="alert('Menu: Ice Cream, Juices, Shakes')"><i class="fas fa-ice-cream fa-2x"></i><p>Shop 5: Desserts</p></div>
+                </div>
+            </div>
+
+            <!-- ========== EXAM HALLS SECTION ========== -->
+            <div id="exam" class="section">
+                <span class="location-tag">Block B: 1st & 2nd Floor</span>
+                <h2>Exam Halls</h2>
+                <div class="img-box"><img src="./images/examhall.png" alt="Exam Hall"></div>
+                <p>All internal and external examinations take place here.</p>
+                <div class="rule-box">
+                    • ID Card and Hall Ticket is Mandatory.<br>
+                    • No electronic gadgets allowed inside.
+                </div>
+            </div>
+
+            <!-- ========== AUDITORIUM SECTION ========== -->
+            <div id="auditorium" class="section">
+                <span class="location-tag">Block B: 3rd & 4th Floor</span>
+                <h2>University Auditorium</h2>
+                <div class="rule-box">
+                    <strong>Rules:</strong><br>
+                    1. Maintain silence during performances.<br>
+                    2. Outside food and drinks are strictly prohibited.<br>
+                    3. ID Card is necessary for entry.
+                </div>
+                <div class="img-box"><img src="./images/auditorium.png" alt="Auditorium"></div>
+            </div>
+
+            <!-- ========== DEPARTMENTS SECTION ========== -->
+            <div id="departments" class="section">
+                <h2>University Departments</h2>
+                <div class="rule-box"><strong>General Rule:</strong> 75% Attendance & ID Card is mandatory for all departments.</div>
+
+                <!-- Computer Engineering -->
+                <div class="dept-card">
+                    <h3><i class="fas fa-laptop-code"></i> Computer Engineering</h3>
+                    <p><b>Location:</b> Block B (1st Floor: Classes | 2nd Floor: Labs)</p>
+                    <p><b>Timing:</b> 10:00 AM - 03:00 PM</p>
+                    <button class="nav-btn" style="width:fit-content" onclick="toggleTable()">View Time Table</button>
+                    <div id="ceTable" style="display:none">
+                        <table>
+                            <tr><th>Day</th><th>10-11 (Lec)</th><th>11-12 (Lec)</th><th>1-3 (2hr Lab)</th></tr>
+                            <tr><td>Mon</td><td>Python</td><td>Java</td><td>OS Lab</td></tr>
+                            <tr><td>Tue</td><td>CGAVM</td><td>OS</td><td>Python Lab</td></tr>
+                            <tr><td>Wed</td><td>UI/UX</td><td>Python</td><td>Java Lab</td></tr>
+                            <tr><td>Thu</td><td>Java</td><td>CGAVM</td><td>UI/UX Lab</td></tr>
+                            <tr><td>Fri</td><td>OS</td><td>UI/UX</td><td>CGAVM Lab</td></tr>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Mechanical Engineering -->
+                <div class="dept-card">
+                    <h3><i class="fas fa-tools"></i> Mechanical Engineering</h3>
+                    <p><b>Location:</b> Block C (Ground Floor: Workshop | 2nd Floor: Labs)</p>
+                    <p><b>Timing:</b> 10:00AM - 03:00PM</p>
+                    <button class="nav-btn" style="width:fit-content" onclick="toggleMechTable()">View Time Table</button>
+                    <div id="mechTable" style="display:none; margin-top:15px;">
+                        <table>
+                            <thead>
+                                <tr><th>Day</th><th>10-11 (Lec)</th><th>11-12 (Lec)</th><th>01-03 (Workshop)</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>Mon</td><td>Thermodynamics</td><td>Machine Design</td><td>Fitting Shop</td></tr>
+                                <tr><td>Tue</td><td>Fluid Mechanics</td><td>Engineering Maths</td><td>CAD Lab</td></tr>
+                                <tr><td>Wed</td><td>Strength of Materials</td><td>Thermodynamics</td><td>Machine Shop</td></tr>
+                                <tr><td>Thu</td><td>Manufacturing Process</td><td>Fluid Mechanics</td><td>Thermal Lab</td></tr>
+                                <tr><td>Fri</td><td>Automobile Eng.</td><td>Kinematics</td><td>Welding Shop</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Electrical Engineering -->
+                <div class="dept-card">
+                    <h3><i class="fas fa-bolt"></i> Electrical Engineering</h3>
+                    <p><b>Location:</b> Block B (5th Floor: Classes | 6th Floor: Labs)</p>
+                    <p><b>Timing:</b> 10:00 AM - 03:00 PM</p>
+                    <button class="nav-btn" style="width:fit-content" onclick="toggleEETable()">View Time Table</button>
+                    <div id="eeTable" style="display:none; margin-top:15px;">
+                        <table>
+                            <thead>
+                                <tr><th>Day</th><th>10-11 (Lec)</th><th>11-12 (Lec)</th><th>01-03 (Lab)</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>Mon</td><td>Circuit Theory</td><td>Digital Electronics</td><td>Basic Electrical Lab</td></tr>
+                                <tr><td>Tue</td><td>Control Systems</td><td>Machines-I</td><td>Electronics Lab</td></tr>
+                                <tr><td>Wed</td><td>Power Electronics</td><td>Circuit Theory</td><td>Simulation Lab</td></tr>
+                                <tr><td>Thu</td><td>Machines-I</td><td>Power Systems</td><td>Machine Lab</td></tr>
+                                <tr><td>Fri</td><td>Signals & Systems</td><td>Maths-III</td><td>Project Workshop</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Pharmacy -->
+                <div class="dept-card">
+                    <h3><i class="fas fa-pills"></i> Pharmacy (B.Pharm/D.Pharm)</h3>
+                    <p><b>Location:</b> Block P (Ground Floor: Medicinal Garden | 1st Floor: Labs)</p>
+                    <p><b>Timing:</b> 10:00 AM - 04:00 PM</p>
+                    <button class="nav-btn" style="width:fit-content" onclick="togglePharmaTable()">View Time Table</button>
+                    <div id="pharmaTable" style="display:none; margin-top:15px;">
+                        <table>
+                            <thead>
+                                <tr><th>Day</th><th>10-11 (Lec)</th><th>11-12 (Lec)</th><th>01-04 (Practical Lab)</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>Mon</td><td>Pharmaceutics-I</td><td>Human Anatomy</td><td>Chemistry Lab</td></tr>
+                                <tr><td>Tue</td><td>Pharmacognosy</td><td>Biochemistry</td><td>Pharmaceutics Lab</td></tr>
+                                <tr><td>Wed</td><td>Pharma Chemistry</td><td>Health Education</td><td>Anatomy Lab</td></tr>
+                                <tr><td>Thu</td><td>Human Anatomy</td><td>Pharmacognosy</td><td>Analysis Lab</td></tr>
+                                <tr><td>Fri</td><td>Biochemistry</td><td>Pharmaceutics-I</td><td>Pharmacognosy Lab</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Fashion Designing -->
+                <div class="dept-card">
+                    <h3><i class="fas fa-cut"></i> Fashion Designing</h3>
+                    <p><b>Location:</b> Block F (2nd Floor: Design Studio | 3rd Floor: Sewing Lab)</p>
+                    <p><b>Timing:</b> 10:00 AM - 04:30 PM</p>
+                    <button class="nav-btn" style="width:fit-content" onclick="toggleFashionTable()">View Time Table</button>
+                    <div id="fashionTable" style="display:none; margin-top:15px;">
+                        <table>
+                            <thead>
+                                <tr><th>Day</th><th>10-11:30 (Studio)</th><th>11:30-01 (Theory)</th><th>02-04:30 (Lab)</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>Mon</td><td>Fashion Illustration</td><td>Textile Science</td><td>Garment Construction</td></tr>
+                                <tr><td>Tue</td><td>Pattern Making</td><td>History of Fashion</td><td>Draping Workshop</td></tr>
+                                <tr><td>Wed</td><td>Elements of Design</td><td>Fabric Analysis</td><td>Stitching Lab</td></tr>
+                                <tr><td>Thu</td><td>Fashion Sketching</td><td>Apparel Marketing</td><td>Surface Ornamentation</td></tr>
+                                <tr><td>Fri</td><td>Computer-Aided Design</td><td>Merchandising</td><td>Portfolio Development</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ========== PARKING SECTION ========== -->
+            <div id="parking" class="section">
+                <span class="location-tag">Main Campus & Underground</span>
+                <h2><i class="fas fa-parking"></i> Real-time Parking Status</h2>
+
+                <div class="rule-box" style="background: #e8f0fe; border-left-color: #003399;">
+                    <strong>Live Info:</strong> Parking slots update every time you check.
+                </div>
+
+                <div class="canteen-grid">
+                    <div class="dept-card" style="text-align: center; border: 2px solid #28a745;">
+                        <h4>Two Wheeler Parking</h4>
+                        <h1 style="color: #28a745; font-size: 3rem; margin: 10px 0;" id="bikeStatus">45</h1>
+                        <p>Slots Available</p>
+                    </div>
+                    <div class="dept-card" style="text-align: center; border: 2px solid #dc3545;">
+                        <h4>Four Wheeler Parking</h4>
+                        <h1 style="color: #dc3545; font-size: 3rem; margin: 10px 0;" id="carStatus">12</h1>
+                        <p>Slots Available</p>
+                    </div>
+                </div>
+
+                <div class="rule-box">
+                    <p><i class="fas fa-info-circle"></i> <b>Staff Parking:</b> Block A Basement (Reserved)</p>
+                    <p><i class="fas fa-info-circle"></i> <b>Student Parking:</b> Ground Floor North Wing</p>
+                </div>
+
+                <button class="nav-btn" style="width:fit-content; background:var(--blue); color:white;" onclick="refreshParking()">
+                    <i class="fas fa-sync-alt"></i> Refresh Status
+                </button>
+            </div>
+
+            <!-- ========== STUDENT PORTAL SECTION ========== -->
+            <div id="studentPortal" class="section">
+                <h2><i class="fas fa-id-card"></i> Student Portal</h2>
+
+                <div id="loginForm" class="dept-card login-form">
+                    <h3 style="margin-bottom: 20px;">Student Login</h3>
+                    <input type="text" id="studentName" placeholder="Student Name" class="form-input">
+                    <input type="email" id="studentGmail" placeholder="Gmail ID" class="form-input">
+                    <div class="gender-group">
+                        <label class="gender-label">Gender:</label>
+                        <div class="gender-options">
+                            <label class="radio-label">
+                                <input type="radio" name="gender" id="genderMale" value="Male">
+                                <span>Male</span>
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="gender" id="genderFemale" value="Female">
+                                <span>Female</span>
+                            </label>
+                        </div>
+                    </div>
+                    <input type="password" id="studentPass" placeholder="Password (sou@26)" class="form-input">
+                    <button class="nav-btn" style="justify-content: center; width: 100%;" onclick="checkLogin()">Submit</button>
+                    <p id="loginError" class="error-msg">Invalid Password!</p>
+                </div>
+
+                <div id="portalContent" style="display: none;">
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; flex-wrap: wrap; gap: 10px;">
+                        <div class="portal-icons">
+                            <button class="nav-btn" style="width:auto" onclick="showSub('personalInfo')"><i class="fas fa-user"></i> Details</button>
+                            <button class="nav-btn" style="width:auto" onclick="showSub('attendance')"><i class="fas fa-calendar-check"></i> Attendance</button>
+                            <button class="nav-btn" style="width:auto" onclick="showSub('examPortal')"><i class="fas fa-file-invoice"></i> Exam/Result</button>
+                        </div>
+                        <button class="nav-btn" style="width:auto; background:#ff4d4d; color:white;" onclick="logout()"><i class="fas fa-sign-out-alt"></i> Logout</button>
+                    </div>
+
+                    <!-- Personal Info -->
+                    <div id="personalInfo" class="sub-section" style="display: block;">
+                        <div class="dept-card" style="border-style: solid; background: #fff;">
+                            <h3 style="border-bottom: 2px solid var(--blue); padding-bottom:10px; margin-bottom:15px;">Basic Details</h3>
+                            <table style="text-align: left;">
+                                <tr><td><b>Name:</b> <span id="displayStudentName">Rahul Kumar Sharma</span></td><td><b>Enrollment:</b> 23010101001</td></tr>
+                                <tr><td><b>Roll No:</b> CE-45</td><td><b>Department:</b> Computer Engineering</td></tr>
+                                <tr><td><b>Gender:</b> <span id="displayGender">Male</span></td><td><b>DOB:</b> 15/08/2004</td></tr>
+                                <tr><td><b>Gmail:</b> <span id="displayGmail">rahul.s@silveroak.edu.in</span></td><td><b>Contact:</b> +91 98765 43210</td></tr>
+                            </table>
+
+                            <h3 style="background: var(--light-blue); color: #000; padding: 5px 10px; margin-top:20px; border-radius:5px;">Personal Information</h3>
+                            <table style="text-align: left;">
+                                <tr><td><b>Birth Place:</b> Ahmedabad</td><td><b>Religion:</b> Hindu</td></tr>
+                                <tr><td><b>Caste:</b> General</td><td><b>Nationality:</b> Indian</td></tr>
+                                <tr><td><b>Blood Group:</b> O+</td><td><b>Mother Tongue:</b> Gujarati</td></tr>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- Attendance -->
+                    <div id="attendance" class="sub-section" style="display:none;">
+                        <div class="dept-card" style="background: white;">
+                            <h3>Current Semester Attendance: <span style="color: green;">82%</span></h3>
+                            <p>Monthly Attendance Tracker (Current Month)</p>
+                            <div class="attendance-grid" id="attendanceGrid">
+                                <!-- Will be populated by JavaScript if needed -->
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Exam Portal -->
+                    <div id="examPortal" class="sub-section" style="display:none;">
+                        <div class="canteen-grid">
+                            <div class="shop-card" onclick="alert('Exam Form Opening Soon')">
+                                <i class="fas fa-file-signature fa-2x" style="color:var(--blue)"></i>
+                                <h4>Fill Exam Form</h4>
+                            </div>
+                            <div class="shop-card" onclick="alert('Redirecting to Result...')">
+                                <i class="fas fa-poll fa-2x" style="color:var(--blue)"></i>
+                                <h4>View Result</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

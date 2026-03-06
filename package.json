@@ -1,0 +1,39 @@
+{
+  "name": "campus-navigator",
+  "version": "1.0.0",
+  "description": "A comprehensive campus navigation web application for Silver Oak University",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server -p 8080",
+    "dev": "npx http-server -p 8080 -c-1",
+    "build": "echo 'Add your build script here'",
+    "minify-css": "npx csso css/styles.css -o css/styles.min.css",
+    "minify-js": "npx uglify-js js/script.js -o js/script.min.js",
+    "lint": "npx eslint js/",
+    "test": "echo 'Add your test script here'"
+  },
+  "keywords": [
+    "campus",
+    "university",
+    "navigator",
+    "student-portal",
+    "silver-oak"
+  ],
+  "author": "Development Team",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "csso-cli": "^3.0.0",
+    "uglify-js": "^3.17.0",
+    "eslint": "^8.0.0",
+    "http-server": "^14.1.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/campus-navigator.git"
+  },
+  "homepage": "https://www.silveroak.edu",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
